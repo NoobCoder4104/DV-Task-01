@@ -1,0 +1,23 @@
+{
+  "protocol": "SPI",
+  "test_cases": [
+    {
+      "id": "TC_01",
+      "name": "Normal_Transfer",
+      "description": "Send 0xAA and verify received data matches loopback",
+      "priority": "High"
+    },
+    {
+      "id": "TC_02",
+      "name": "Reset_Resilience",
+      "description": "Trigger rst_n at bit 4 and check if SS goes High",
+      "priority": "Critical"
+    },
+    {
+      "id": "TC_03",
+      "name": "Back_to_Back",
+      "description": "Send 0x55 immediately followed by 0xAA",
+      "priority": "Medium"
+    }
+  ]
+}

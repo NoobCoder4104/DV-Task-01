@@ -1,0 +1,1 @@
+{ "day": 1, "task": "ALU Design", "ops": ["ADD", "SUB", "AND", "OR", "XOR"], "data_width": 8 }

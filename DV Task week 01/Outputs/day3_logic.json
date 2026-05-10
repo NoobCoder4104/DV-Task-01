@@ -1,0 +1,1 @@
+{ "day": 3, "task": "Logic", "fsm_states": ["IDLE", "LOAD", "TRANSFER", "DONE"] }

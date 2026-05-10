@@ -1,0 +1,1 @@
+{ "day": 2, "task": "Signal ID", "inputs": ["clk", "rst_n", "a", "b", "op"], "outputs": ["result", "carry_out"] }

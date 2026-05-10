@@ -1,0 +1,8 @@
+{
+  "project": "ALU_Verification",
+  "test_list": [
+    { "id": 1, "operation": "ADD", "description": "Standard 8-bit addition" },
+    { "id": 2, "operation": "AND", "description": "Bitwise AND logic" },
+    { "id": 3, "operation": "OVERFLOW", "description": "Testing carry-out on 0xFF + 1" }
+  ]
+}
